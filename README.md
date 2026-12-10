@@ -12,3 +12,4 @@ This repo holds only the minified build. The source lives in a private repo.
 - KaTeX (MIT, see lib/katex/LICENSE)
 - three.js (MIT)
 - 3Dmol.js (BSD-3-Clause)
+- SmilesDrawer (MIT, see lib/smiles-drawer.LICENSE.md)
