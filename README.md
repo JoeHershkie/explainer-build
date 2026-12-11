@@ -13,3 +13,6 @@ This repo holds only the minified build. The source lives in a private repo.
 - three.js (MIT)
 - 3Dmol.js (BSD-3-Clause)
 - SmilesDrawer (MIT, see lib/smiles-drawer.LICENSE.md)
+
+## On-device voice (voice/)
+- Kitten TTS micro v0.8 (Apache-2.0, see voice/LICENSE.md), split into parts under 20 MB. Run in the browser by kitten-tts-webgpu (MIT), loaded from jsDelivr's npm mirror. Used only where the browser has WebGPU; otherwise the system voice reads.
